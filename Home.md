@@ -31,3 +31,30 @@ https://www.dr-lex.be/software/hypercard.html
 * FUNET Macintosh FTP Mirror
 
 https://ftp.zx.net.nz/pub/mirror/ftp.funet.fi/pub/mac/hypercard/
+
+* Systemless
+
+https://systemless.org
+
+***
+
+* まきがめ (Macigame)
+
+https://www.vector.co.jp/soft/mac/game/se032774.html
+
+* ウルティメイト・スペル (ultimatespell S-RPG)
+
+https://ultimatespell.ikaduchi.com
+
+* はいぱあれもん (HyperLemon eroge - HyperCard Stack Game)
+
+https://web.archive.org/web/20120421085847/http://www42.tok2.com/home/hyperlemon/
+https://archive.org/details/hyper-lemon-vol.-5-and-vol.-7
+
+* 秘密結社ゲーム (GARAGE17 - HyperCard Stack Game)
+
+https://hyperzebra-51c01.firebaseapp.com/macos9/garage17/himitu.sit
+
+* シムレストラン (Sim Restaurant - HyperCard Stack Game)
+
+https://www.vector.co.jp/soft/mac/game/se052527.html

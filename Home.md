@@ -36,7 +36,7 @@ https://ftp.zx.net.nz/pub/mirror/ftp.funet.fi/pub/mac/hypercard/
 
 https://systemless.org
 
-* Discmaster
+* (CD-ROM image) Discmaster
 
 https://discmaster.textfiles.com/cd-rom/Magazine%20-%20Coverdisc?search=Mac
 

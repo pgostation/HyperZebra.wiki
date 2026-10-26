@@ -14,11 +14,11 @@ https://www.vector.co.jp/vpack/filearea/mac
 
 * (Apps) MacTrobe
 
-https://mactrove.com/
+https://mactrove.com
 
 * (Apps) Macintosh Garden
 
-https://macintoshgarden.org/
+https://macintoshgarden.org
 
 * (Apps) Macintosh Repository
 
@@ -63,3 +63,7 @@ https://hyperzebra-51c01.firebaseapp.com/macos9/garage17/himitu.sit
 * シムレストラン (Sim Restaurant - HyperCard Stack Game)
 
 https://www.vector.co.jp/soft/mac/game/se052527.html
+
+* サムライメック (Samurai Mech - Japanese RPG)
+
+https://samuraimech.com

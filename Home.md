@@ -56,7 +56,7 @@ https://www.vector.co.jp/vpack/filearea/mac
 
 https://discmaster.textfiles.com/cd-rom/Magazine%20-%20Coverdisc?search=Mac
 
-### 個別アプリのダウンロード
+### Games
 
 * まきがめ (Macigame)
 

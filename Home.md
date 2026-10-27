@@ -56,7 +56,7 @@ https://www.vector.co.jp/vpack/filearea/mac
 
 https://discmaster.textfiles.com/cd-rom/Magazine%20-%20Coverdisc?search=Mac
 
-![Mac100% 1999-02](mac100percent9902.jpg)
+![Mac100% 1999-02](wiki/images/mac100percent9902.jpg)
 
 ### Games
 

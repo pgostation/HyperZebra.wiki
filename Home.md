@@ -1,30 +1,14 @@
-### Links
+### Links for HyperCard Stacks Download
 
-* (Stacks) Internet Archive — HyperCard Stacks
+* Internet Archive — HyperCard Stacks
 
 https://archive.org/details/hypercardstacks
 
-* (Stacks) Pantechnicon
+* Pantechnicon
 
 https://hypercard.org/Pantechnicon/
 
-* (Japanese Stacks and Apps) Vector
-
-https://www.vector.co.jp/vpack/filearea/mac
-
-* (Apps) MacTrobe
-
-https://mactrove.com
-
-* (Apps) Macintosh Garden
-
-https://macintoshgarden.org
-
-* (Apps) Macintosh Repository
-
-https://www.macintoshrepository.org
-
-* (Stacks) Dr. Lex's HyperCard Stuff
+* Dr. Lex's HyperCard Stuff
 
 https://www.dr-lex.be/software/hypercard.html
 
@@ -32,15 +16,47 @@ https://www.dr-lex.be/software/hypercard.html
 
 https://ftp.zx.net.nz/pub/mirror/ftp.funet.fi/pub/mac/hypercard/
 
-* Systemless
+### Links for Classic Mac Apps Download
+
+* MacTrobe
+
+https://mactrove.com
+
+* Macintosh Garden
+
+https://macintoshgarden.org
+
+* Macintosh Repository
+
+https://www.macintoshrepository.org
+
+* (Games) Systemless
 
 https://systemless.org
 
-* (CD-ROM image) Discmaster
+* Gryphel Project — Macintosh Plus Software
+
+https://www.gryphel.com/c/sw/
+
+* macos.retro-os.live
+
+https://macos.retro-os.live
+
+* My Abandonware
+
+https://www.myabandonware.com/howto/mac
+
+### Links for Japanse Stacks and Mac Apps Download (日本語のスタックやMacアプリ)
+
+* (Japanese Stacks and Apps) Vector - ベクター ソフトウェアライブラリ
+
+https://www.vector.co.jp/vpack/filearea/mac
+
+* (CD-ROM image) DiscMaster - 昔のMac雑誌の付録CD-ROMイメージ検索
 
 https://discmaster.textfiles.com/cd-rom/Magazine%20-%20Coverdisc?search=Mac
 
-***
+### 個別アプリのダウンロード
 
 * まきがめ (Macigame)
 
@@ -67,3 +83,15 @@ https://www.vector.co.jp/soft/mac/game/se052527.html
 * サムライメック (Samurai Mech - Japanese RPG)
 
 https://samuraimech.com
+
+* Bugdom (Mac OS 9 and Serial)
+
+https://www.pangeasoft.net/bug/register.html
+
+* Flappy Mac by gruz 
+
+https://gruz.itch.io/flappymac
+
+* Glider
+
+https://www.gryphel.com/c/sw/arcade/glider/

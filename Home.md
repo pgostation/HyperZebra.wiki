@@ -46,6 +46,10 @@ https://macos.retro-os.live
 
 https://www.myabandonware.com/howto/mac
 
+* VintageAppleMac.com
+
+https://www.vintageapplemac.com
+
 ### Links for Japanse Stacks and Mac Apps Download (日本語のスタックやMacアプリ)
 
 * (Japanese Stacks and Apps) Vector - ベクター ソフトウェアライブラリ

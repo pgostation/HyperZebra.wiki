@@ -26,6 +26,8 @@ https://mactrove.com
 
 https://macintoshgarden.org
 
+https://oldapplestuff.com/repo/Macintosh/Macintosh_Garden/
+
 * Macintosh Repository
 
 https://www.macintoshrepository.org

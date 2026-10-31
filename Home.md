@@ -18,10 +18,6 @@ https://ftp.zx.net.nz/pub/mirror/ftp.funet.fi/pub/mac/hypercard/
 
 ### Links for Classic Mac Apps Download
 
-* MacTrobe
-
-https://mactrove.com
-
 * Macintosh Garden
 
 https://macintoshgarden.org
